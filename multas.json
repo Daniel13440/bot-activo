@@ -1,0 +1,17 @@
+{
+  "1138682814376714240": [
+    {
+      "numero": 1,
+      "oficial": {
+        "id": "735882996782989372",
+        "tag": "caldito_ar"
+      },
+      "razon": "🔸 **Artículo 10:** Estacionar en un lugar no permitido: 🏛️ 200€\n🔸 **Artículo 11:** Estacionar indebidamente: 🏛️ 100€",
+      "tiempo": { "años": 0, "meses": 0, "dias": 0 },
+      "multa": 300,
+      "fecha": "2025-08-07T03:47:27.705Z",
+      "pagado": false,
+      "activa": true
+    }
+  ]
+}
